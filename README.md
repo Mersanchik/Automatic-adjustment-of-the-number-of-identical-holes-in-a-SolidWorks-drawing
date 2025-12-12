@@ -1,0 +1,1 @@
+# Automatic-adjustment-of-the-number-of-identical-holes-in-a-SolidWorks-drawing
